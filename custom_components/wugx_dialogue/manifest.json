@@ -1,0 +1,9 @@
+{
+  "domain": "wugx_dialogue",
+  "name": "WUGX 墨水屏小雨对话",
+  "version": "0.19.0",
+  "documentation": "https://github.com/109nns/wugx-epaper",
+  "dependencies": ["esphome"],
+  "iot_class": "local_push",
+  "codeowners": []
+}
